@@ -16,7 +16,7 @@ app.get('/aanbod', function (request, response) {
 En hierna kan je in de html van het plaatje deze hoogte en breedte meegeven
 
 ``` html
-                    <img src="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>"  width="<%= vraag.image.width %>" height="<%= vraag.image.height %>"
+<img src="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>"  width="<%= vraag.image.width %>" height="<%= vraag.image.height %>"
 ```
 
 
