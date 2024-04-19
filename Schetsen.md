@@ -8,6 +8,7 @@
 
 # Site map
 
-![Uploading site map sprint 10.png…]()
+![site map sprint 10](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/1199af11-de74-4a42-962f-530f1f886548)
+
 
 
