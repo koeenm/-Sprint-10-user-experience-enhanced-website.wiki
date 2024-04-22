@@ -15,3 +15,6 @@ Geef meer aandacht aan de verschillende fases van de DLC, want ze zijn allemaal 
 Na de feedback die ik heb gekregen ben ik van plan meer mijn bewijslast op orde te hebben, dit kan ik gaan doen door beter mijn werk te documenteren. Vooral de analyse en ontwerp fases ontbraken bij mij afgelopen blok en nu lijkt het mij goed dus meer te focussen om die documentatie voldoende te hebben, waardoor ik ook gelijk meer bewijslast heb om aan te tonen dat ik bepaalde onderwerpen onder de knie heb.
 
 Ook heb ik te horen gekregen dat ik meer moet gaan schetsen. En dit sluit weer aan bij de ontwerp fase, die nu nog onvoldoende was. Dus alle tips die ik heb gekregen vallen eigenlijk allemaal op hun plek en kan in principe allemaal tegelijk aanpakken.
+
+## Feedback
+
