@@ -42,7 +42,7 @@ Het script is twee keer zo lang dan de server.js, in de comments van mijn [scrip
 
 Om de like te kunnen posten maak je eerst een form aan waarbij je een "post" method meegeeft
 
-Hierna voeg je een label met een input toe, hier doe ik daarna nog een span bij waarbij de hoeveelheid likes word meegegeven. Dit zorgt er ook voor dat je, wanneer je de site refresht de like count ziet toenemen
+Hierna voeg je een label met een input toe, hier doe ik daarna nog een span bij waarbij de hoeveelheid likes word meegegeven. Dit zorgt er ook voor dat je, wanneer je de site refresht de like count ziet toenemen omdat dit uit de server word opgehaald
 
 ``` html
  <form action="/like" method="POST">
