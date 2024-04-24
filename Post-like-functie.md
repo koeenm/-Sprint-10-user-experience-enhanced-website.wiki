@@ -38,3 +38,18 @@ Hierna schrijf je een else waarin je een response me geeft in het geval de servi
 
 Het script is twee keer zo lang dan de server.js, in de comments van mijn [script.js](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/blob/main/public/script.js) staat uitgelegd hoe de code werkt:  
 
+## ejs
+
+Om de like te kunnen posten maak je eerst een form aan waarbij je een "post" method meegeeft
+
+Hierna voeg je een label met een input toe, hier doe ik daarna nog een span bij waarbij de hoeveelheid likes word meegegeven. Dit zorgt er ook voor dat je, wanneer je de site refresht de like count ziet toenemen
+
+``` html
+ <form action="/like" method="POST">
+    <label class="heart-checkbox" for="<%= aanbod.id %>-like">
+       <input type="checkbox" name="like" id="<%= aanbod.id %>-like" value="<%= aanbod.id %>" />
+       <span><%= aanbod.likes %></span>
+    </label>
+  </form>            
+html
+
