@@ -19,4 +19,28 @@ En hierna kan je in de html van het plaatje deze hoogte en breedte meegeven
 <img src="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>"  width="<%= vraag.image.width %>" height="<%= vraag.image.height %>"
 ```
 
+## Image optimization
+
+Om pagina's sneller te kunnen laden kan je je images een avif of webp bestand maken. Krijn heeft woensdag laten zien hoe je dat met een paar regels code voor elkaar kan krijgen.
+
+``` html
+        <picture>
+            <source srcset="https://fdnd-agency.directus.app/assets/<%= aanbod.image.id %>?format=avif" type="image/avif">
+            <source srcset="https://fdnd-agency.directus.app/assets/<%= aanbod.image.id %>?format=webp" type="image/webp">
+            <img src="https://fdnd-agency.directus.app/assets/<%= aanbod.image.id %>" width="<%= aanbod.image.width %>" height="<%= aanbod.image.height %>" alt="<%- aanbod.title %>">
+        </picture>
+```
+
+Voor deze html, lighthouse score van 75:
+
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/72443b8f-6369-466a-bc58-e1eb53306bf6)
+
+Na deze html, lighthouse score van 99:
+
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/ef11bb5a-aaea-48c5-a58e-20fa817c6152)
+
+
+
+
+
 
