@@ -1,0 +1,37 @@
+Shoutout naar Ryan, ik heb de code van hem overgenomen, eerst had ik al de like functie voor elkaar gekregen, maar sloeg het niet op in de server. Dankzij de code van Ryan werkt dat nu wel. Dus ga ik de code uitwerken zodat ik het ook goed begrijp
+
+## Server.js
+
+Als eerste maak je een post route aan en schrijf je consts voor het id van het initiatief en voor de likes.
+
+``` js
+app.post("/like", async function (request, response) {
+  const initiatiefId = request.body.initiatiefId;
+  const likes = request.body.likes;
+```
+
+Hierna schrijf je een if statement voor de 'intiatiefID' const en fetch je data uit directus: (elaborate)
+
+``` js
+      fetchJson(`${apiUrl}/${initiatiefId}`, {
+          method: "PATCH",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ likes: likes })
+```
+
+Dit zorgt ervoor dat de aantal like in directus update.
+
+Hierna schrijf je een else waarin je een response me geeft in het geval de service niet gevonden word:
+
+``` js
+  } else {
+    // Laat het weten als de service niet gevonden is.
+    console.log("Service niet gevonden voor ID:", initiatiefId);
+    response.status(404).send("Service niet gevonden");
+  }
+});
+```
+
+## Script.js
