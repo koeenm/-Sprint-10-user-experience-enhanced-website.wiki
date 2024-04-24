@@ -51,5 +51,5 @@ Hierna voeg je een label met een input toe, hier doe ik daarna nog een span bij 
        <span><%= aanbod.likes %></span>
     </label>
   </form>            
-html
+```
 
