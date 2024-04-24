@@ -20,3 +20,23 @@ Nadat ik die regel heb toegevoegd:
 
 De serve images in next gen format pop up is weg, en de properly size images is met 5,000 KiB gedaald
 
+<br>
+
+Als ik een avif srcset toevoeg dan krijg ik een foutmelding en worden niet alle images geladen:
+
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/425cf7e6-26bb-4f77-949c-b45a656841f6)
+
+``` html
+   <source srcset="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>?format=avif" type="image/avif">
+   <source srcset="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>?format=webp" type="image/webp">
+```
+
+En als ik alleen de webp erbij heb dan word wel alles ingeladen en krijg ik niet dezelfde fout:
+
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/68589ee0-ae2d-401d-a961-547d85084266)
+
+``` html
+   <source srcset="https://fdnd-agency.directus.app/assets/<%= vraag.image.id %>?format=webp" type="image/webp">
+```
+
+
