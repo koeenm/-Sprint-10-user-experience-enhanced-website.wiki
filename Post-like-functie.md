@@ -35,3 +35,6 @@ Hierna schrijf je een else waarin je een response me geeft in het geval de servi
 ```
 
 ## Script.js
+
+Het script is twee keer zo lang dan de server.js, in de comments van mijn [script.js](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/blob/main/public/script.js) staat uitgelegd hoe de code werkt:  
+
