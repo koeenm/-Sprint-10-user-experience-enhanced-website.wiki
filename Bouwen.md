@@ -49,6 +49,11 @@ Ik heb in mijn head deze regel code toegevoegd:
 
 Deze regel zorgt er voor dat wanneer je van pagina naar een andere pagina navigeert op mijn website hij niet in een keer overspringt naar de nieuwe pagina, maar hij naar die pagina toe fade
 
+## Like button stylen
+
+Ik heb nu nog een standaard checkbox als like knop:
+
+
 
 
 
