@@ -53,6 +53,10 @@ Deze regel zorgt er voor dat wanneer je van pagina naar een andere pagina navige
 
 Ik heb nu nog een standaard checkbox als like knop:
 
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/2d0b3f28-ee70-4a80-8c67-edff1f3bfdcf)
+
+Dit wil ik veranderen naar een hartje en om de checkbox te veranderen moet ik daar het volgende voor doen:
+
 
 
 
