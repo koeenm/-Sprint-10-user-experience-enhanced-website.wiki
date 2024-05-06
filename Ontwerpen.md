@@ -10,7 +10,18 @@
 
 # Breakdown schets
 
+Voor de like functie hebben we verschillende states bedacht
+
 ![322422015-c9e2af7b-28de-4f74-93e5-49c9a2d45576](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/905791bb-f5fe-4cad-95af-ba345d2d33e8)
+
+# Like knop op kaartje
+
+Voor nu ziet de like knop er nog als een normale checkbox uit:
+
+![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/2d0b3f28-ee70-4a80-8c67-edff1f3bfdcf)
+
+later wil ik dit hier naar gaan veranderen:
+
 
 
 
