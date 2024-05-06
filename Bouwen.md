@@ -39,6 +39,16 @@ Na deze html:
 
 ![image](https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/ef11bb5a-aaea-48c5-a58e-20fa817c6152)
 
+## Meta view transition
+
+Ik heb in mijn head deze regel code toegevoegd:
+
+``` html
+<meta name="view-transition" content="same-origin" />
+```
+
+Deze regel zorgt er voor dat wanneer je van pagina naar een andere pagina navigeert op mijn website hij niet in een keer overspringt naar de nieuwe pagina, maar hij naar die pagina toe fade
+
 
 
 
