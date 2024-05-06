@@ -22,6 +22,7 @@ Voor nu ziet de like knop er nog als een normale checkbox uit:
 
 later wil ik dit hier naar gaan veranderen:
 
+<img width=600 src="https://github.com/koeenm/-Sprint-10-user-experience-enhanced-website/assets/144009715/367eb59f-768d-4f5c-ab1d-c537bd32ece6">
 
 
 
